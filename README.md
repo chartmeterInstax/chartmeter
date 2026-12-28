@@ -1,4 +1,4 @@
-# ChartMeter — Test A: iPhone EV calibration for instant-film metering
+ ChartMeter — Test A: iPhone EV calibration for instant-film metering
 
 ChartMeter is an iPhone light-meter app in development for instant film (Instax/Polaroid). Before you shoot, it will show which parts of the scene are likely to blow out to white or crush to black on the print.
 
@@ -26,7 +26,7 @@ You also need: a tripod (full test), a computer (Windows or Mac), and a cable. T
 ## Files in this release
 
 - `ChartMeter-unsigned.ipa` — test app v1.0 (1), bundle ID `com.chartmeter.app`, iOS 16+
-- `ChartMeter_Source.zip` — the app's Swift source, published for transparency so you can verify what it does before sideloading
+- `ChartMeter_Source.zip` and the `source/` folder — the test app's Swift source, open source under the MIT License (see `LICENSE`), so you can verify what it does before sideloading
 - `ChartMeter_TestA_Guide_en.pdf` / `_zh.pdf` / `_ja.pdf` — 12-page test guides
 - `SHA256SUMS.txt` — checksums for all files above
 
@@ -49,4 +49,4 @@ Testers who return usable data get the Pro features free when the app launches, 
 
 ## License note
 
-Source is published for transparency and testing. No open-source license is granted at this stage; all rights reserved.
+The ChartMeter test app source code (the `source/` folder and `ChartMeter_Source.zip`) is open source under the [MIT License](LICENSE). The test guides and other documentation in this repository remain © chen, all rights reserved. The future commercial ChartMeter app is a separate product and is not covered by this license.
