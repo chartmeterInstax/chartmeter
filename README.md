@@ -49,4 +49,4 @@ Testers who return usable data get the Pro features free when the app launches, 
 
 ## License note
 
-The ChartMeter test app source code (the `source/` folder and `ChartMeter_Source.zip`) is open source under the [MIT License](LICENSE). The test guides and other documentation in this repository remain © chen, all rights reserved. The future commercial ChartMeter app is a separate product and is not covered by this license.
+The ChartMeter test app source code (the `source/` folder and `ChartMeter_Source.zip`) is open source under the [MIT License](LICENSE). The test guides and other documentation in this repository remain © chen, all rights reserved.  The ChartMeter metering app itself is still in development and is not covered by this license; this test app is a calibration data-collection tool, not the metering app, and is and will remain completely free.
