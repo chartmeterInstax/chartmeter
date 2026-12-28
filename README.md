@@ -1,4 +1,4 @@
- ChartMeter — Test A: iPhone EV calibration for instant-film metering
+ # ChartMeter — Test A: iPhone EV calibration for instant-film metering
 
 ChartMeter is an iPhone light-meter app in development for instant film (Instax/Polaroid). Before you shoot, it will show which parts of the scene are likely to blow out to white or crush to black on the print.
 
