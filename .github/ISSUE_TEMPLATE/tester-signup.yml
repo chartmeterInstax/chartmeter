@@ -1,0 +1,75 @@
+name: "🧪 Join Test A / テスター参加 / 参加测A"
+description: "Sign up as a ChartMeter Test A calibration tester (takes ~30 seconds)"
+title: "[Tester] "
+labels: ["tester-signup"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping calibrate ChartMeter! Fill in what you can — model + chart is enough to start.
+        **Never post your Apple ID password anywhere, including here.**
+        No GitHub account? Email chartmeter@muse.ai instead.
+  - type: dropdown
+    id: model
+    attributes:
+      label: iPhone model
+      description: Most-needed groups first. iOS 16+; SE / mini / Air / e are out of scope this round.
+      options:
+        - iPhone 12 / 13
+        - iPhone 14 (or 13 Pro)
+        - iPhone 15 / 16 / 17
+        - iPhone 15 Pro (or 14 Pro)
+        - iPhone 17 Pro (or 16 Pro)
+        - Other (tell us below)
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version
+      placeholder: "e.g. 18.2"
+  - type: dropdown
+    id: chart
+    attributes:
+      label: Do you have a ColorChecker / grayscale chart?
+      options:
+        - "Yes — full Test A (chart readings + exposure ladder, ~15 min)"
+        - "No chart — exposure ladder only (plain gray wall, still useful)"
+        - "Not sure / something similar (describe below)"
+    validations:
+      required: true
+  - type: input
+    id: chart-model
+    attributes:
+      label: Chart model (if any)
+      placeholder: "e.g. ColorChecker Passport Photo 2"
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer for sideloading (free Apple ID + cable)
+      options:
+        - Mac
+        - Windows
+        - "No computer (ask us — we may still find a way)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: lighting
+    attributes:
+      label: Lighting you can test under (full Test A)
+      options:
+        - label: Daylight
+        - label: Indoor / tungsten
+        - label: LED / fluorescent
+        - label: "Exposure ladder only — no chart lighting needed"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Tripod availability, instant-film cameras you shoot, questions — anything.
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Thank-you
+      options:
+        - label: "I'd like the opt-in in-app credit if my data is used (Pro features are free either way)"
