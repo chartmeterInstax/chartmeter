@@ -4,6 +4,8 @@ ChartMeter is an iPhone light-meter app in development for instant film (Instax/
 
 **Test A** is the first calibration step: how accurately does each iPhone's main camera turn brightness differences into EV differences? We need real measurements from real devices, grouped by camera hardware generation.
 
+Status: beta calibration test (Test A) — testers wanted, see below.
+
 ## Testers wanted — most-needed models
 
 | Group | Preferred | Alternative |
