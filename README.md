@@ -1,10 +1,10 @@
- # ChartMeter — Test A: iPhone EV calibration for instant-film metering
+ # ChartMeter — Test A: measuring each iPhone model's light-capture deviation （偏差值）
 
-ChartMeter is an iPhone light-meter app in development for instant film (Instax/Polaroid). Before you shoot, it will show which parts of the scene are likely to blow out to white or crush to black on the print.
+This public test app only measures how much each iPhone model deviates in capturing light (its deviation value, 偏差值). It is completely free and open source under the MIT license. Recruitment is only for testers to run this deviation test. The data collected will help develop a separate future app for Instax/Polaroid users to see a scene's light ratio.
 
-**Test A** is the first calibration step: how accurately does each iPhone's main camera turn brightness differences into EV differences? We need real measurements from real devices, grouped by camera hardware generation.
+**Test A** is this deviation test: how accurately does each iPhone's main camera turn brightness differences into EV differences? We need real measurements from real devices, grouped by camera hardware generation, so each model's deviation can be measured.
 
-Status: beta calibration test (Test A) — testers wanted, see below.
+Status: free, MIT open-source deviation test app (Test A) — testers wanted to run the deviation test, see below.
 
 ## Testers wanted — most-needed models
 
@@ -47,8 +47,8 @@ No GitHub account? Email **chartmeter@muse.ai** instead, with the same details a
 
 ## Thank-you
 
-Testers who return usable data get the Pro features free when the app launches, and a credit in the app (opt-in).
+Testers who return usable data get the future light-ratio app free at launch, and an opt-in credit.
 
 ## License note
 
-The ChartMeter test app source code (the `source/` folder and `ChartMeter_Source.zip`) is open source under the [MIT License](LICENSE). The test guides and other documentation in this repository remain © chen, all rights reserved.  The ChartMeter metering app itself is still in development and is not covered by this license; this test app is a calibration data-collection tool, not the metering app, and is and will remain completely free.
+The ChartMeter test app source code (the `source/` folder and `ChartMeter_Source.zip`) is open source under the [MIT License](LICENSE). The test guides and other documentation in this repository remain © chen, all rights reserved.  The separate future light-ratio app is not covered by this license. This test app only measures light-capture deviation and is and will remain completely free.
