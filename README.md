@@ -1,4 +1,4 @@
- # ChartMeter — Test A: measuring each iPhone model's light-capture deviation （偏差值）
+# ChartMeter — Test A: measuring each iPhone model's light-capture deviation （偏差值）
 
 This public test app only measures how much each iPhone model deviates in capturing light (its deviation value, 偏差值). It is completely free and open source under the MIT license. Recruitment is only for testers to run this deviation test. The data collected will help develop a separate future app for Instax/Polaroid users to see a scene's light ratio.
 
@@ -17,6 +17,11 @@ Status: free, MIT open-source deviation test app (Test A) — testers wanted to 
 | 5 | iPhone 17 Pro | 16 Pro |
 
 iOS 16+. SE / mini / Air / e models are out of scope for this round. First round closes **2027-01-31**, or earlier when all groups are filled.
+
+### Two ways to take part
+- **With a gray/color card:** the full calibration test.
+- **Without a card:** a short ladder test only — no purchase needed.
+Both tracks measure the same thing: how much light your iPhone model actually captures. Every tester receives a personal deviation report for their model. This test app is free and MIT-licensed; the data will be used to develop a separate app that shows scene light ratios for instant-film/Polaroid users.
 
 ## Two ways to help
 
