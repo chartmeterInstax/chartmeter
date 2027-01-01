@@ -18,11 +18,6 @@ Status: free, MIT open-source deviation test app (Test A) — testers wanted to 
 
 iOS 16+. SE / mini / Air / e models are out of scope for this round. First round closes **2027-01-31**, or earlier when all groups are filled.
 
-### Two ways to take part
-- **With a gray/color card:** the full calibration test.
-- **Without a card:** a short ladder test only — no purchase needed.
-Both tracks measure the same thing: how much light your iPhone model actually captures. Every tester receives a personal deviation report for their model. This test app is free and MIT-licensed; the data will be used to develop a separate app that shows scene light ratios for instant-film/Polaroid users.
-
 ## Two ways to help
 
 - **Full Test A (most wanted):** you have a ColorChecker or similar grayscale chart. Chart readings under 3 lighting conditions (auto + locked white balance) plus the automatic exposure-ladder test. About 15 minutes.
